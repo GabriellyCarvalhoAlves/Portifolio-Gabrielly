@@ -1,0 +1,960 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f20b91">
+
+    <title>Gabrielly Alves | English Teacher</title>
+
+    <style>
+        :root {
+            --pink: #f20b91;
+            --pink-light: #fff0f8;
+            --background: #fff8fc;
+            --text: #382536;
+            --muted: #806c7c;
+            --white: #ffffff;
+            --border: #f5d8e9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--background);
+            color: var(--text);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.65;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1120px;
+            margin: auto;
+        }
+
+        /* MENU */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: rgba(255, 248, 252, .95);
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav {
+            min-height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: var(--pink);
+        }
+
+        .menu {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .menu a:hover {
+            color: var(--pink);
+        }
+
+        .menu-button {
+            display: none;
+            border: none;
+            background: var(--pink-light);
+            color: var(--pink);
+            padding: 10px;
+            border-radius: 10px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        /* BOTÕES */
+
+        .button {
+            display: inline-block;
+            background: var(--pink);
+            color: white;
+            padding: 13px 22px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: .3s;
+            border: 1px solid var(--pink);
+        }
+
+        .button:hover {
+            background: #d9007d;
+            transform: translateY(-3px);
+        }
+
+        .button-white {
+            background: white;
+            color: var(--pink);
+        }
+
+        /* INÍCIO */
+
+        .hero {
+            padding: 90px 0;
+            background: linear-gradient(
+                125deg,
+                #fff4fa,
+                #ffe4f3,
+                #fff8fc
+            );
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .subtitle {
+            color: var(--pink);
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: .8rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 6vw, 75px);
+            line-height: 1.05;
+            margin: 20px 0;
+        }
+
+        .hero h1 span {
+            color: var(--pink);
+        }
+
+        .hero p {
+            color: var(--muted);
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .hero-note {
+            margin-top: 20px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .presentation-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 30px;
+            padding: 40px 25px;
+            text-align: center;
+            box-shadow: 0 15px 45px #9d22691f;
+            transform: rotate(1deg);
+        }
+
+        .avatar {
+            width: 110px;
+            height: 110px;
+            margin: 15px auto;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(145deg, #ffb8df, var(--pink));
+            color: white;
+            font-size: 45px;
+        }
+
+        .presentation-card h2 {
+            font-family: Georgia, serif;
+            font-size: 30px;
+            font-weight: normal;
+        }
+
+        .english-title {
+            color: var(--pink);
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 20px;
+        }
+
+        .sparkles {
+            color: var(--pink);
+            font-size: 25px;
+        }
+
+        /* SEÇÕES */
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            margin-bottom: 35px;
+        }
+
+        .section-title small {
+            color: var(--pink);
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section-title h2 {
+            font-size: clamp(30px, 4vw, 45px);
+            line-height: 1.2;
+            margin: 12px 0;
+        }
+
+        .section-title p {
+            color: var(--muted);
+            max-width: 650px;
+        }
+
+        /* SOBRE MIM */
+
+        .about {
+            display: grid;
+            grid-template-columns: .8fr 1.2fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-image {
+            min-height: 320px;
+            background: linear-gradient(145deg, #ffdeef, #fff2f9);
+            border-radius: 30px;
+            display: grid;
+            place-items: center;
+            color: var(--pink);
+            font-family: Georgia, serif;
+            font-size: 90px;
+            font-style: italic;
+        }
+
+        .about-text p {
+            color: var(--muted);
+            margin-bottom: 15px;
+        }
+
+        .qualities {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .quality {
+            padding: 14px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 15px;
+        }
+
+        .quality span {
+            color: var(--pink);
+            font-weight: bold;
+        }
+
+        /* AULAS */
+
+        .pink-section {
+            background: #fff0f8;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 28px;
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            transition: .3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px #9d22691a;
+        }
+
+        .service-icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .tagline {
+            margin-top: 25px;
+            padding: 20px;
+            background: white;
+            border: 1px dashed #f2a6d0;
+            border-radius: 15px;
+        }
+
+        /* METODOLOGIA */
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .step {
+            background: white;
+            border: 1px solid var(--border);
+            padding: 25px;
+            border-radius: 20px;
+        }
+
+        .step-number {
+            color: var(--pink);
+            font-weight: bold;
+        }
+
+        .step h3 {
+            margin: 10px 0;
+        }
+
+        .step p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        /* PERFIL PROFISSIONAL */
+
+        .profile {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .profile-card {
+            background: white;
+            padding: 28px;
+            border: 1px solid var(--border);
+            border-radius: 22px;
+        }
+
+        .profile-card h3 {
+            margin-bottom: 15px;
+        }
+
+        .profile-info {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 13px 0;
+            border-bottom: 1px solid #f7e7f0;
+            font-size: 14px;
+        }
+
+        .profile-info span {
+            color: var(--muted);
+        }
+
+        .profile-info strong {
+            text-align: right;
+        }
+
+        /* CONTATO */
+
+        .contact {
+            background: linear-gradient(125deg, #f20b91, #d9007d);
+            color: white;
+        }
+
+        .contact-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .contact h2 {
+            font-size: clamp(32px, 4vw, 48px);
+            line-height: 1.1;
+            margin: 15px 0;
+        }
+
+        .contact p {
+            color: #ffe0f1;
+            max-width: 550px;
+        }
+
+        .contact-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        /* RODAPÉ */
+
+        footer {
+            padding: 25px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        footer strong {
+            color: var(--pink);
+        }
+
+        /* RESPONSIVIDADE */
+
+        @media (max-width: 800px) {
+            .menu {
+                display: none;
+                position: absolute;
+                top: 75px;
+                left: 0;
+                right: 0;
+                background: var(--background);
+                padding: 25px;
+                flex-direction: column;
+            }
+
+            .menu.active {
+                display: flex;
+            }
+
+            .menu-button {
+                display: block;
+            }
+
+            .hero-content,
+            .about {
+                grid-template-columns: 1fr;
+            }
+
+            .presentation-card {
+                max-width: 430px;
+                margin: auto;
+            }
+
+            .services,
+            .steps,
+            .profile {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 480px) {
+            section {
+                padding: 60px 0;
+            }
+
+            .hero {
+                padding: 60px 0;
+            }
+
+            .qualities {
+                grid-template-columns: 1fr;
+            }
+
+            .profile-info {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header>
+        <nav class="container">
+
+            <a href="#inicio" class="logo">
+                Gabrielly <span>Alves.</span>
+            </a>
+
+            <ul class="menu" id="menu">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#aulas">Minhas aulas</a></li>
+                <li><a href="#metodo">Metodologia</a></li>
+                <li><a href="#perfil">Perfil</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <button class="menu-button" id="menuButton">
+                ☰
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- INÍCIO -->
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+
+                <div>
+                    <div class="subtitle">
+                        ✦ English made welcoming
+                    </div>
+
+                    <h1>
+                        Seu inglês começa
+                        <span>aqui.</span>
+                    </h1>
+
+                    <p>
+                        Aprender um novo idioma pode ser mais leve
+                        do que você imagina. Aulas de inglês para
+                        iniciantes, com acolhimento, prática e
+                        respeito ao seu ritmo.
+                    </p>
+
+                    <a href="#contato" class="button">
+                        Quero aprender inglês ↗
+                    </a>
+
+                    <a href="#aulas" class="button button-white">
+                        Conheça as aulas
+                    </a>
+
+                    <div class="hero-note">
+                        Aulas online e presenciais ·
+                        Iniciantes de todas as idades
+                    </div>
+                </div>
+
+                <div class="presentation-card">
+
+                    <div class="sparkles">✧ ✦ ✧</div>
+
+                    <div class="avatar">G</div>
+
+                    <h2>Gabrielly Alves</h2>
+
+                    <div class="english-title">
+                        English Teacher
+                    </div>
+
+                    <p style="margin-top: 20px;">
+                        Learn with confidence,
+                        <br>
+                        grow with English.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SOBRE MIM -->
+        <section id="sobre">
+            <div class="container about">
+
+                <div class="about-image">
+                    hello!
+                </div>
+
+                <div class="about-text">
+
+                    <div class="section-title">
+                        <small>Um prazer, sou a Gabrielly</small>
+
+                        <h2>
+                            O inglês sempre fez parte
+                            da minha história.
+                        </h2>
+                    </div>
+
+                    <p>
+                        Sou apaixonada pelo idioma desde a infância
+                        e quero transformar essa paixão em uma
+                        experiência de aprendizagem positiva
+                        para outras pessoas.
+                    </p>
+
+                    <p>
+                        Acredito que cada aluno tem seu próprio
+                        ritmo e que aprender fica mais fácil quando
+                        existe espaço para perguntar, praticar
+                        e errar sem medo.
+                    </p>
+
+                    <p>
+                        Meu objetivo é compartilhar meus
+                        conhecimentos e ajudar você a desenvolver
+                        suas habilidades no inglês com mais
+                        confiança, em aulas claras, dinâmicas
+                        e acolhedoras.
+                    </p>
+
+                    <div class="qualities">
+
+                        <div class="quality">
+                            <span>✦</span>
+                            Respeito ao seu ritmo
+                        </div>
+
+                        <div class="quality">
+                            <span>✦</span>
+                            Explicações acessíveis
+                        </div>
+
+                        <div class="quality">
+                            <span>✦</span>
+                            Prática desde o início
+                        </div>
+
+                        <div class="quality">
+                            <span>✦</span>
+                            Ambiente acolhedor
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- AULAS -->
+        <section class="pink-section" id="aulas">
+            <div class="container">
+
+                <div class="section-title">
+                    <small>O que podemos aprender</small>
+
+                    <h2>
+                        Inglês para a sua fase
+                        e seus objetivos.
+                    </h2>
+
+                    <p>
+                        Aulas pensadas especialmente para quem
+                        está começando ou quer construir uma
+                        base mais segura no idioma.
+                    </p>
+                </div>
+
+                <div class="services">
+
+                    <article class="service-card">
+                        <div class="service-icon">🌷</div>
+
+                        <h3>English from Zero</h3>
+
+                        <p>
+                            Comece do básico: vocabulário,
+                            expressões do dia a dia, formação
+                            de frases e primeiros passos
+                            na comunicação em inglês.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">📚</div>
+
+                        <h3>English for School</h3>
+
+                        <p>
+                            Reforce os conteúdos escolares,
+                            tire dúvidas e desenvolva mais
+                            segurança com atividades e
+                            explicações adaptadas ao seu momento.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">💬</div>
+
+                        <h3>Basic Conversation</h3>
+
+                        <p>
+                            Pratique diálogos simples e situações
+                            cotidianas para ganhar familiaridade
+                            com o idioma e começar a se expressar.
+                        </p>
+                    </article>
+
+                </div>
+
+                <div class="tagline">
+                    ♡ Para iniciantes de todas as idades ·
+                    Aulas online e presenciais ·
+                    Conteúdo adequado aos seus objetivos
+                </div>
+
+            </div>
+        </section>
+
+        <!-- METODOLOGIA -->
+        <section id="metodo">
+            <div class="container">
+
+                <div class="section-title">
+                    <small>Uma experiência de aprendizagem leve</small>
+
+                    <h2>
+                        Aprender no seu ritmo
+                        também é evoluir.
+                    </h2>
+
+                    <p>
+                        Quero que você se sinta confortável
+                        para participar, perguntar e experimentar
+                        o inglês desde a primeira aula.
+                    </p>
+                </div>
+
+                <div class="steps">
+
+                    <article class="step">
+                        <div class="step-number">
+                            01 — CONHECER
+                        </div>
+
+                        <h3>Entender seus objetivos</h3>
+
+                        <p>
+                            Conversamos sobre o que você deseja
+                            aprender e o que faz sentido
+                            para sua rotina.
+                        </p>
+                    </article>
+
+                    <article class="step">
+                        <div class="step-number">
+                            02 — APRENDER
+                        </div>
+
+                        <h3>Construir sua base</h3>
+
+                        <p>
+                            Trabalhamos vocabulário, gramática
+                            e expressões com explicações simples
+                            e exemplos práticos.
+                        </p>
+                    </article>
+
+                    <article class="step">
+                        <div class="step-number">
+                            03 — PRATICAR
+                        </div>
+
+                        <h3>Ganhar confiança</h3>
+
+                        <p>
+                            Você coloca o conteúdo em prática
+                            com atividades e situações reais,
+                            respeitando seu tempo.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PERFIL PROFISSIONAL -->
+        <section class="pink-section" id="perfil">
+            <div class="container">
+
+                <div class="section-title">
+                    <small>Perfil profissional</small>
+
+                    <h2>
+                        Conhecimento em constante
+                        desenvolvimento.
+                    </h2>
+
+                    <p>
+                        Minha formação no idioma é uma jornada
+                        contínua. Busco aprimorar meus conhecimentos
+                        para compartilhar o inglês de forma
+                        responsável e acessível.
+                    </p>
+                </div>
+
+                <div class="profile">
+
+                    <div class="profile-card">
+
+                        <h3>Formação e idiomas</h3>
+
+                        <div class="profile-info">
+                            <span>Inglês</span>
+                            <strong>Nível avançado</strong>
+                        </div>
+
+                        <div class="profile-info">
+                            <span>Formação em inglês</span>
+                            <strong>CNA · Advanced 2</strong>
+                        </div>
+
+                        <div class="profile-info">
+                            <span>Trajetória</span>
+                            <strong>4º ano de formação</strong>
+                        </div>
+
+                        <div class="profile-info">
+                            <span>Ensino Médio</span>
+                            <strong>SESI · 2026</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="profile-card">
+
+                        <h3>O que levo para as aulas</h3>
+
+                        <div class="profile-info">
+                            <span>Abordagem</span>
+                            <strong>Dinâmica e acolhedora</strong>
+                        </div>
+
+                        <div class="profile-info">
+                            <span>Público</span>
+                            <strong>Iniciantes de todas as idades</strong>
+                        </div>
+
+                        <div class="profile-info">
+                            <span>Modalidade</span>
+                            <strong>Online e presencial</strong>
+                        </div>
+
+                        <div class="profile-info">
+                            <span>Foco</span>
+                            <strong>Base e confiança no idioma</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contact" id="contato">
+            <div class="container contact-content">
+
+                <div>
+                    <div class="subtitle" style="color: #ffe0f1;">
+                        ✦ Your English journey starts here
+                    </div>
+
+                    <h2>
+                        Vamos dar o primeiro passo?
+                    </h2>
+
+                    <p>
+                        Me conte um pouquinho sobre seus
+                        objetivos com o inglês. Será um prazer
+                        conversar e pensar em um caminho de
+                        aprendizagem para você.
+                    </p>
+                </div>
+
+                <div class="contact-buttons">
+
+                    <a
+                        href="https://wa.me/5511960749998?text=Ol%C3%A1%2C%20Gabrielly!%20Gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20de%20ingl%C3%AAs."
+                        target="_blank"
+                        rel="noopener"
+                        class="button button-white"
+                    >
+                        Falar pelo WhatsApp ↗
+                    </a>
+
+                    <a
+                        href="mailto:gabriellyalves.teacher@gmail.com"
+                        class="button button-white"
+                    >
+                        Enviar e-mail
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container">
+            © 2026 <strong>Gabrielly Alves</strong>
+            · English Teacher
+            <br>
+            Learn with confidence, grow with English. ✧
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        const menuButton = document.getElementById("menuButton");
+        const menu = document.getElementById("menu");
+
+        menuButton.addEventListener("click", function () {
+
+            menu.classList.toggle("active");
+
+            menuButton.textContent =
+                menu.classList.contains("active") ? "✕" : "☰";
+
+        });
+
+        // Fecha o menu ao clicar em uma opção
+
+        document.querySelectorAll(".menu a").forEach(function(link) {
+
+            link.addEventListener("click", function() {
+
+                menu.classList.remove("active");
+                menuButton.textContent = "☰";
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
