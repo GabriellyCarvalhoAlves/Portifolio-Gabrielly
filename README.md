@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=ff9acb&text=Gabrielly%20Carvalho&fontColor=ffffff&fontSize=48&fontAlignY=45&desc=English%20Teacher%20Portfolio&descAlignY=65&descSize=18" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb6d9,50:ed83bb,100:d96ca8&height=230&section=header&text=Gabrielly%20Carvalho%20Alves&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=English%20Teacher%20Portfolio&descSize=20&descAlignY=60&animation=fadeIn" width="100%" />
+
 
 <br>
 
