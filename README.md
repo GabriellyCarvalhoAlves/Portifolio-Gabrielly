@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎀 Gabrielly Carvalho Alves
+# Gabrielly Carvalho Alves
 
 ### English Teacher | Private English Lessons
 
@@ -33,11 +33,11 @@ My goal is to create a comfortable and motivating learning environment, helping 
 
 I aim to provide lessons that are:
 
-- 🌸 Dynamic and interactive
-- 🎀 Light and welcoming
-- ⭐ Adapted to each student's learning pace
-- 💬 Focused on practical communication
-- 📚 Designed to make learning easier and more enjoyable
+- Dynamic and interactive
+- Light and welcoming
+-  Adapted to each student's learning pace
+-  Focused on practical communication
+-  Designed to make learning easier and more enjoyable
 
 ## 📚 Lessons
 
