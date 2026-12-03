@@ -190,14 +190,6 @@ I'd love to hear from you!
 
 **Made with ♡ by Gabrielly Carvalho Alves**
 
-*Every word learned is a new door opened.*
-
-</div>
-
-<div align="center">
-
-Made with 💗 by Gabrielly
-
 *Teaching with care, learning with purpose.*
 
 </div>
