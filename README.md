@@ -1,13 +1,25 @@
+
 <div align="center">
 
-# Gabrielly Carvalho Alves
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=ff9acb&text=Gabrielly%20Carvalho&fontColor=ffffff&fontSize=48&fontAlignY=45&desc=English%20Teacher%20Portfolio&descAlignY=65&descSize=18" width="100%" />
 
-### English Teacher | Private English Lessons
+<br>
 
-*Learning English can be light, fun and meaningful! ♡*
+### ୨୧ Welcome to my little corner of English education! ୨୧
 
-<img src="https://img.shields.io/badge/English-Advanced-ff69b4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Teaching-English-ffc0cb?style=for-the-badge" />
+**Teaching with care, inspiring through language.**
+
+<br>
+
+<img src="https://img.shields.io/badge/English%20Level-Advanced-ec75ae?style=for-the-badge&labelColor=fff0f6" />
+<img src="https://img.shields.io/badge/Focus-English%20Teaching-f5a3c7?style=for-the-badge&labelColor=fff0f6" />
+<img src="https://img.shields.io/badge/Lessons-Online%20%26%20In--person-e98bb8?style=for-the-badge&labelColor=fff0f6" />
+
+<br><br>
+
+<a href="https://github.com/GabriellyCarvalhoAlves">
+<img src="https://img.shields.io/badge/GitHub-Visit%20my%20profile-dc6b9e?style=flat-square&logo=github&logoColor=white" />
+</a>
 
 </div>
 
@@ -15,74 +27,170 @@
 
 ## 🌷 About Me
 
-Hello! I'm Gabrielly, an English enthusiast who has always been fascinated by the language and its ability to connect people, cultures and opportunities.
+Hello! I'm **Gabrielly Carvalho Alves**, an aspiring English teacher with a genuine passion for languages, communication and education.
 
-I'm currently building my journey as an English teacher, with the goal of helping students discover that learning a new language can be an enjoyable and rewarding experience.
+English has always been a language that captivated me. Throughout my learning journey, I discovered how much I enjoy not only studying it, but also sharing my knowledge and helping others feel confident using it.
 
-I believe that every student has their own learning pace, which is why I value patience, dedication and welcoming lessons.
+I'm currently developing my journey as a private English teacher, creating lessons that are **dynamic, welcoming and adapted to each student's needs**.
 
-## 🎓 Education
+I believe learning a language should be an enjoyable experience, where making mistakes is part of growing and every little achievement matters.
 
-- **English Course:** CNA – Advanced 2
-- **English Level:** Advanced
-- **Training:** 4th year of English studies
+> *"A different language is a different vision of life."* ♡
 
-## 💗 My Teaching Goals
+## 🎀 My Teaching Philosophy
 
-My goal is to create a comfortable and motivating learning environment, helping beginners develop confidence and build their English skills step by step.
+My purpose is to make English feel accessible, interesting and less intimidating, especially for beginners.
 
-I aim to provide lessons that are:
+I want every student to feel comfortable asking questions, practicing pronunciation, making mistakes and discovering their own potential.
 
-- Dynamic and interactive
-- Light and welcoming
--  Adapted to each student's learning pace
--  Focused on practical communication
--  Designed to make learning easier and more enjoyable
+My lessons are guided by three principles:
 
-## 📚 Lessons
+| ♡ | Principle | What it means |
+|:---:|---|---|
+| 🌸 | **Welcoming** | A safe and comfortable environment to learn without fear. |
+| ✨ | **Dynamic** | Interactive activities that make learning more engaging. |
+| 💗 | **Personalized** | Respecting each student's pace, goals and difficulties. |
 
-I offer English lessons for beginners of all ages.
+## 📚 What I Teach
 
-| Lesson Type | Description |
-|---|---|
-| English from Zero | Learn the basics of English step by step. |
-| Basic Grammar | Understand essential grammar structures. |
-| Vocabulary | Expand your vocabulary for everyday situations. |
-| Basic Conversation | Practice simple conversations and build confidence. |
-| School Support | Review and strengthen English school content. |
+My lessons are designed for **beginners of all ages**, with content organized to make learning easier and more natural.
 
-**Available formats:** Online and in-person lessons.
+<details>
+<summary>🌱 English from Zero</summary>
+
+A first step into the English language!
+
+- Alphabet and pronunciation
+- Greetings and introductions
+- Basic vocabulary
+- Numbers, colors and everyday expressions
+- Simple sentence construction
+
+</details>
+
+<details>
+<summary>📖 Basic Grammar & Vocabulary</summary>
+
+Building a strong foundation for communication.
+
+- Personal pronouns
+- Verb to be
+- Simple Present
+- Articles and prepositions
+- Everyday vocabulary
+- Basic questions and answers
+
+</details>
+
+<details>
+<summary>💬 Basic Conversation</summary>
+
+Learning to communicate with more confidence.
+
+- Introducing yourself
+- Talking about your routine
+- Asking and answering questions
+- Everyday situations
+- Practical speaking activities
+
+</details>
+
+<details>
+<summary>🎓 English School Support</summary>
+
+Extra support for students who want to strengthen their English.
+
+- Reviewing school content
+- Grammar explanations
+- Vocabulary practice
+- Exercises and revision
+- Support according to individual needs
+
+</details>
+
+## 🦢 My Learning Journey
+
+<div align="center">
+
+| Education | Details |
+|:---|:---|
+| **English Course** | CNA – Advanced 2 |
+| **English Proficiency** | Advanced |
+| **Training** | 4th year of English studies |
+| **Current Goal** | Developing my experience as an English teacher |
+
+</div>
 
 ## ✨ Skills & Qualities
 
-- Advanced English
-- Communication
+<div align="center">
+
+<img src="https://img.shields.io/badge/English-Advanced-f4a1c4?style=flat-square" />
+<img src="https://img.shields.io/badge/Communication-Strong-f4a1c4?style=flat-square" />
+<img src="https://img.shields.io/badge/Organization-Strong-f4a1c4?style=flat-square" />
+<img src="https://img.shields.io/badge/Adaptability-Strong-f4a1c4?style=flat-square" />
+<img src="https://img.shields.io/badge/Creativity-Teaching-f4a1c4?style=flat-square" />
+
+</div>
+
 - Responsibility and commitment
-- Patience and dedication
+- Patience and empathy
+- Clear communication
 - Organization and planning
-- Adaptability
-- Creative teaching strategies
+- Creativity in learning activities
+- Dedication to continuous learning
 
-## 🌼 My Philosophy
+## 💻 My Portfolio Website
 
-I believe learning a language should be an experience that inspires curiosity, confidence and new possibilities.
+<div align="center">
 
-My purpose is not just to teach English, but to make every student feel comfortable enough to learn, practice, make mistakes and grow.
+### A little more about my work ♡
 
-*Every new word is a new possibility!* ♡
+This repository also includes my personal portfolio website, created to introduce my teaching profile, present my lesson formats and make it easier for students to get in touch.
 
----
+**Explore the website to discover my teaching approach, services and professional profile.**
 
-## 📩 Contact
+<br>
 
-Interested in learning English with me?
+<a href="index.html">
+<img src="https://img.shields.io/badge/🌸%20Explore%20My%20Portfolio-Open%20Website-e879ad?style=for-the-badge" />
+</a>
 
-Feel free to get in touch!
+</div>
 
-- **Email:** gabriellyalves.teacher@gmail.com
-- **GitHub:** [@GabriellyCarvalhoAlves](https://github.com/GabriellyCarvalhoAlves)
+### What's inside?
 
----
+- Personal introduction and professional profile
+- English lesson options
+- Teaching methodology
+- Online and in-person lesson information
+- Contact section for prospective students
+
+## 💌 Let's Connect!
+
+Are you interested in learning English or getting to know more about my lessons?
+
+I'd love to hear from you!
+
+<div align="center">
+
+<a href="mailto:gabriellyalves.teacher@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get%20in%20touch-e98bb8?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/GabriellyCarvalhoAlves">
+<img src="https://img.shields.io/badge/GitHub-Follow%20my%20journey-dc6b9e?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6d5&height=120&section=footer" width="100%" />
+
+**Made with ♡ by Gabrielly Carvalho Alves**
+
+*Every word learned is a new door opened.*
+
+</div>
 
 <div align="center">
 
